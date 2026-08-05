@@ -23,7 +23,7 @@ spec:
       containers:
       - name: frontend
 
-        image: vishalv26/electronix-frontend:v3
+        image: shivoo/electronix-frontend:1.2
 
         imagePullPolicy: Always
 
